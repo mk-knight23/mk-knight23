@@ -79,11 +79,11 @@ Previous independent work includes US client engagements. I welcome remote colla
 ## Public project pulse
 
 <!-- PROJECT-SNAPSHOT:START -->
-Public repository snapshot · checked 2026-11-23 UTC.
+Public repository snapshot · checked 2026-11-30 UTC.
 
 | Repository | Main language | Stars | Last pushed (UTC) |
 | --- | --- | ---: | --- |
-| [MK-QuizFlow](https://github.com/mk-knight23/MK-QuizFlow) | TypeScript | 8 | 2026-07-27 |
+| [MK-QuizFlow](https://github.com/mk-knight23/MK-QuizFlow) | TypeScript | 9 | 2026-07-27 |
 | [AI-ASSISTANTS-ECOSYSTEM](https://github.com/mk-knight23/AI-ASSISTANTS-ECOSYSTEM) | HTML | 0 | 2026-10-19 |
 | [AI-ASSISTANT-OPENCODE](https://github.com/mk-knight23/AI-ASSISTANT-OPENCODE) | HTML | 0 | 2026-10-19 |
 | [AI-SDK-ANTHROPIC](https://github.com/mk-knight23/AI-SDK-ANTHROPIC) | Python | 0 | 2026-05-07 |
