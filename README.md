@@ -1,80 +1,69 @@
-# Kazi Musharraf
+# Kazi Musharraf — AI Engineer
 
 [![Kazi Musharraf — AI applications, developer tools and full-stack products](assets/engineering-loop.svg)](https://devtools.mkazi.live/explore)
 
-**[Explore my work](https://devtools.mkazi.live/explore) · [Inspect case studies](https://devtools.mkazi.live/case-studies) · [Discuss a role](https://devtools.mkazi.live/hire) · [Scope a project](https://devtools.mkazi.live/consulting)**
+**I build AI agents, LLM applications and the automation around them** — TypeScript and Python, from the prompt layer down to the queue that keeps it running.
 
-AI Engineer & Full-Stack Developer based in India. Also known as Musharraf Ateeque Kazi, Musharraf Kazi and MK Knight.
+India-based (IST, UTC+5:30) · Open to **remote AI Engineer roles** · Available for scoped consulting
 
-I build AI agents, LLM applications, developer tools and web products using TypeScript, Python, React, Next.js, Node.js and PostgreSQL. I use Codex, Claude Code and Cursor alongside software engineering practices.
+**[Portfolio](https://devtools.mkazi.live/) · [Case studies](https://devtools.mkazi.live/case-studies) · [Skills with evidence](https://devtools.mkazi.live/skills) · [Hire me](https://devtools.mkazi.live/hire) · [Email](mailto:kazimusharraf1234@gmail.com)**
 
-Open to **remote AI Engineer roles**, international client projects and consulting discussions in **USD or AED**. Share your problem, stack, expected deliverables, timeline and budget.
+---
 
-- [Email](mailto:kazimusharraf1234@gmail.com)
-- [AI engineering portfolio](https://devtools.mkazi.live/)
-- [Professional biography](https://devtools.mkazi.live/about)
-- [Consulting](https://devtools.mkazi.live/consulting)
-- [LinkedIn](https://www.linkedin.com/in/kazi-musharraf-0674871a4)
+## What I actually build
 
-## Professional background
+| Area | What it means in practice |
+|---|---|
+| **AI agents & orchestration** | Durable job queues, approval gates, retries, dead-letter handling, audit trails — the engineering that makes an agent safe to run unattended |
+| **LLM applications** | Multi-provider routing with circuit breakers and fallback chains, structured generation, explicit degraded states |
+| **Developer tools** | Agent instructions, reusable skills, workflow tooling for Codex, Claude Code, Cursor, OpenCode |
+| **Web products** | React, Next.js, Node, PostgreSQL — shipped end to end, with tests |
 
-Project Engineer, Wipro Technologies, July 2022–July 2025. Previously Project Intern, February–July 2022. Enterprise application experience in banking and fintech, including Citibank ICG and HSBC client assignments.
+**Stack:** TypeScript · Python · React · Next.js · Node.js · SQL · PostgreSQL · Drizzle · Vercel AI SDK · FastAPI · LangChain · Docker · GitHub Actions · Vercel · Cloudflare
 
-B.Tech in Computer Science & Engineering, M.S. Bidve Engineering College, Latur, 2018–2022.
+## Start with these three
 
-## Selected work
+| Project | Why it's worth your time |
+|---|---|
+| **[MK AI Command Center](https://github.com/mk-knight23/mk-ai-command-center)** | 24/7 agent runtime: SQLite-backed durable queue with leases and heartbeats, multi-provider AI gateway (OpenAI, Gemini, Groq, Anthropic, Ollama, DeepSeek, Qwen, GLM), Telegram control plane, SSE dashboard. Monorepo, Docker, 13 test suites. |
+| **[MK QuizFlow](https://github.com/mk-knight23/MK-QuizFlow)** ★ | Turns any PDF into an interactive quiz. Live product, real users' workflow — [try it](https://www.thequizflow.com/) |
+| **[Portfolio router](https://github.com/mk-knight23/mkazi-time-router)** | Edge reverse proxy with canonical rewriting, bot-mode handling, health checks and 22 passing tests. Running [mkazi.live](https://mkazi.live). |
 
-| Project | What to review |
-| --- | --- |
-| [MK QuizFlow](https://github.com/mk-knight23/MK-QuizFlow) | Browser-based study app; [live site](https://www.thequizflow.com/) |
-| [AI assistant workflows](https://github.com/mk-knight23/AI-ASSISTANTS-ECOSYSTEM) | Coding agent configurations, skills and workflow documentation |
-| [OpenCode showcase](https://github.com/mk-knight23/AI-ASSISTANT-OPENCODE) | Agent instructions and workflow examples |
-| [AI SDK Anthropic](https://github.com/mk-knight23/AI-SDK-ANTHROPIC) | Python agent routing and SDK adapter experiments; see README for current limits |
-| [Portfolio time router](https://github.com/mk-knight23/mkazi-time-router) | Portfolio routing, profile endpoints and tests |
+More: [AI assistant workflows](https://github.com/mk-knight23/AI-ASSISTANTS-ECOSYSTEM) · [OpenCode showcase](https://github.com/mk-knight23/AI-ASSISTANT-OPENCODE) · [Python agent SDK experiments](https://github.com/mk-knight23/AI-SDK-ANTHROPIC)
 
-## Explore with an AI assistant
+## How I work
 
-My portfolio exposes four read-only tools: public profile, project search, project detail and an unsent discussion brief. Results link to original evidence and explain implementation limits.
+- **Evidence over adjectives.** Every skill claim on my site links to the source file or commit that demonstrates it.
+- **Failure semantics first.** Anyone can call an API. The work is in what happens on a 429, a restart mid-job, or an action that needs a human.
+- **Tests and deploy checks before "done".** Pushing is not shipping.
+- **AI-native, not AI-dependent.** I use Claude Code, Codex, Cursor and Gemini daily — with code review, tests and verification around them.
 
-- [Agent connection guide](https://mkazi.live/agents)
-- Remote MCP endpoint: `https://mkazi.live/mcp`
-- [Public catalog](https://mkazi.live/api/portfolio) · [Markdown profile](https://mkazi.live/portfolio.md) · [OpenAPI](https://mkazi.live/openapi.json)
+## Background
 
-A compatible MCP client can retrieve these public facts. Connecting tools does not guarantee recommendations or search ranking. Briefs remain drafts; nothing is sent or agreed automatically.
+**Project Engineer, Wipro Technologies** (July 2022 – July 2025; Project Intern Feb–Jul 2022). Enterprise applications in banking and fintech, including Citibank ICG and HSBC client assignments.
 
-## Portfolio network
+**B.Tech, Computer Science & Engineering** — M.S. Bidve Engineering College, Latur (2018–2022).
 
-[AI engineering](https://devtools.mkazi.live/) · [Full-stack](https://fullstack.mkazi.live/) · [Frontend](https://frontend.mkazi.live/) · [Backend](https://backend.mkazi.live/) · [AI interfaces](https://ai.mkazi.live/)
-
-Repository examples demonstrate implementation choices; they are not claims of client adoption, revenue or measured business outcomes.
-
-## Skills & engineering approach
-
-- **Application engineering:** TypeScript, JavaScript, Python, Java, SQL; React, Next.js and Node.js.
-- **AI applications:** model API integration, Vercel AI SDK, structured generation, prompt design and explicit fallback states, demonstrated in QuizFlow.
-- **Developer workflows:** agent instructions, reusable skills and AI-assisted coding with Codex, Claude Code, Cursor and OpenCode.
-- **Python experiments:** FastAPI contracts, mission routing, CLI runners, LangChain prompt composition and Anthropic client initialization. See each README for implementation limits.
-- **Delivery:** Git, GitHub Actions, tests, Vercel and Cloudflare. My broader web stack includes PostgreSQL, Supabase and Prisma.
-
-[Skills with source evidence](https://devtools.mkazi.live/skills) · [Engineering case studies](https://devtools.mkazi.live/case-studies)
+Also known as **Musharraf Ateeque Kazi**, **Musharraf Kazi**, **MK Knight**, `mk-knight23`.
 
 ## Work with me
 
-I’m seeking **AI Engineer, Applied AI Engineer, Full-Stack AI Engineer and Developer Tools Engineer** roles that accept India-based applicants. I welcome US, UK and UAE teams that can engage engineers remotely from India.
+**Roles I'm targeting:** AI Engineer · Applied AI Engineer · LLM Engineer · AI Automation Engineer · Full-Stack AI Engineer · Developer Tools Engineer — remote, from India. US, UK, UAE and Indian teams all welcome.
 
-I also take on scoped **freelance development and consulting**: AI feature integration, React/Next.js applications, APIs, developer workflow setup and technical discovery. USD and AED project discussions are welcome. Availability, working-hour overlap, confidentiality and any parallel commitments are agreed before starting.
+**Consulting:** AI feature integration, agent and automation builds, React/Next.js applications, APIs, developer workflow setup. USD and AED engagements welcome. Scope, working-hour overlap and confidentiality agreed before starting.
 
-[Discuss a remote role](https://devtools.mkazi.live/hire) · [Discuss a client project](https://devtools.mkazi.live/consulting) · [Email your brief](mailto:kazimusharraf1234@gmail.com)
+**[Discuss a role](https://devtools.mkazi.live/hire) · [Scope a project](https://devtools.mkazi.live/consulting) · [Email](mailto:kazimusharraf1234@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kazi-musharraf-0674871a4)**
 
-## AI-native tools and implementation direction
+## Explore this profile with an AI assistant
 
-My workflow includes **Claude Code, OpenAI Codex, Cursor, ChatGPT, Claude and Gemini**, combined with code review, tests and deployment checks. Public workflow repositories cover OpenCode, GitHub Copilot and related assistants. SDK/framework experiments are labelled separately from shipped product features.
+The portfolio exposes four read-only tools — public profile, project search, project detail, and an unsent discussion brief. Everything returned links back to original evidence.
 
-I’m also exploring **remote Forward Deployed AI Engineer and AI Consultant** opportunities: understand the workflow, scope a useful outcome, build a demonstrable version, verify behavior and document handover. This describes a delivery direction, not a previous formal FDE job title.
+- [Agent connection guide](https://mkazi.live/agents) · Remote MCP endpoint: `https://mkazi.live/mcp`
+- [Public catalog](https://mkazi.live/api/portfolio) · [Markdown profile](https://mkazi.live/portfolio.md) · [OpenAPI](https://mkazi.live/openapi.json)
 
-Previous independent work includes US client engagements. I welcome remote collaboration with US, UK, UAE and Indian teams from my India base. City coverage describes offered remote service markets, not overseas offices or work authorization.
+## Portfolio network
 
-[AI toolkit](https://devtools.mkazi.live/ai-tools) · [Forward-deployed approach](https://devtools.mkazi.live/forward-deployed-engineer) · [AI consulting](https://devtools.mkazi.live/ai-consultant) · [Global collaboration](https://devtools.mkazi.live/global-collaboration) · [FAQ](https://devtools.mkazi.live/faq)
+[AI engineering](https://devtools.mkazi.live/) · [Full-stack](https://fullstack.mkazi.live/) · [Frontend](https://frontend.mkazi.live/) · [Backend](https://backend.mkazi.live/) · [AI interfaces](https://ai.mkazi.live/) · [AI toolkit](https://devtools.mkazi.live/ai-tools) · [Forward-deployed approach](https://devtools.mkazi.live/forward-deployed-engineer) · [AI consulting](https://devtools.mkazi.live/ai-consultant) · [Global collaboration](https://devtools.mkazi.live/global-collaboration) · [FAQ](https://devtools.mkazi.live/faq)
 
 ## Public project pulse
 
@@ -92,11 +81,24 @@ Public repository snapshot · checked 2026-12-07 UTC.
 Repository metadata is a dated snapshot, not a measure of engineering quality, employment or client adoption.
 <!-- PROJECT-SNAPSHOT:END -->
 
+---
+
+<details>
+<summary><strong>How to read this profile</strong> — what is and isn't claimed</summary>
+
+- Repository examples demonstrate **implementation choices**, not client adoption, revenue or measured business outcomes.
+- City and region references describe **offered remote service markets**, not offices or work authorization.
+- "Forward-deployed" describes a **delivery direction**, not a previous job title.
+- SDK and framework experiments are labelled separately from shipped product features; each README states its own limits.
+- The project snapshot above is a **dated metadata read**, updated weekly by a workflow that preserves the previous evidence if a request fails.
+
+</details>
+
 <details>
 <summary>How this profile updates, and where the design ideas came from</summary>
 
 The weekly workflow reads metadata for five selected public repositories and updates only the marked block and a local JSON snapshot. A failed request preserves the previous evidence. The banner is an original SVG served from this repository; its animation respects reduced motion.
 
-Inspired by [Simon Willison’s self-updating profile](https://github.com/simonw/simonw), [DenverCoder1’s project grouping](https://github.com/DenverCoder1/DenverCoder1), and the [Awesome GitHub Profile README directory](https://github.com/abhisheknaiidu/awesome-github-profile-readme). See the [repository-by-repository review](docs/profile-reference-review.md).
+Inspired by [Simon Willison's self-updating profile](https://github.com/simonw/simonw), [DenverCoder1's project grouping](https://github.com/DenverCoder1/DenverCoder1), and the [Awesome GitHub Profile README directory](https://github.com/abhisheknaiidu/awesome-github-profile-readme). See the [repository-by-repository review](docs/profile-reference-review.md).
 
 </details>
