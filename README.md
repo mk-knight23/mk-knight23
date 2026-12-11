@@ -21,13 +21,15 @@ India-based (IST, UTC+5:30) · Open to **remote AI Engineer roles** · Available
 
 **Stack:** TypeScript · Python · React · Next.js · Node.js · SQL · PostgreSQL · Drizzle · Vercel AI SDK · FastAPI · LangChain · Docker · GitHub Actions · Vercel · Cloudflare
 
-## Start with these three
+## Featured work
 
-| Project | Why it's worth your time |
-|---|---|
-| **[MK AI Command Center](https://github.com/mk-knight23/mk-ai-command-center)** | 24/7 agent runtime: SQLite-backed durable queue with leases and heartbeats, multi-provider AI gateway (OpenAI, Gemini, Groq, Anthropic, Ollama, DeepSeek, Qwen, GLM), Telegram control plane, SSE dashboard. Monorepo, Docker, 13 test suites. |
-| **[MK QuizFlow](https://github.com/mk-knight23/MK-QuizFlow)** ★ | Turns any PDF into an interactive quiz. Live product, real users' workflow — [try it](https://www.thequizflow.com/) |
-| **[Portfolio router](https://github.com/mk-knight23/mkazi-time-router)** | Edge reverse proxy with canonical rewriting, bot-mode handling, health checks and 22 passing tests. Running [mkazi.live](https://mkazi.live). |
+| Project | What it demonstrates | Proof |
+|---|---|---|
+| **[MK AI Command Center](https://github.com/mk-knight23/mk-ai-command-center)** | 24/7 agent runtime: durable queue with leases and heartbeats, multi-provider LLM gateway (OpenAI, Gemini, Groq, Anthropic, Ollama, DeepSeek, Qwen, GLM), Telegram control plane, SSE dashboard, Docker | monorepo, 13 suites |
+| **[MK AI Organization](https://github.com/mk-knight23/mk-ai-org)** | Autonomous org on Chinese open-weight models: frozen contracts, task state machine, reliability layer (breaker, retry, dead letters, budget guard, emergency stop), gate runner that refuses to pass on unexecuted evidence | **741 tests, zero npm deps** |
+| **[MK AutoApply V4](https://github.com/mk-knight23/mk-autoapply-v4)** | Chrome MV3 automation engine: 22-state application machine, 5-layer dedupe against a real ledger, durable queue with PANIC STOP, anti-automation trap detection | **309 tests, tsc clean** |
+| **[MK QuizFlow](https://github.com/mk-knight23/MK-QuizFlow)** ★ | Turns any PDF into an interactive quiz — shipped product | [live](https://www.thequizflow.com/) |
+| **[Portfolio router](https://github.com/mk-knight23/mkazi-time-router)** | Edge reverse proxy: canonical rewriting, bot-mode handling, health checks, fallback | **22 tests**, running [mkazi.live](https://mkazi.live) |
 
 More: [AI assistant workflows](https://github.com/mk-knight23/AI-ASSISTANTS-ECOSYSTEM) · [OpenCode showcase](https://github.com/mk-knight23/AI-ASSISTANT-OPENCODE) · [Python agent SDK experiments](https://github.com/mk-knight23/AI-SDK-ANTHROPIC)
 
